@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hardware_Checker: Knowledge Graph Requirement &amp; Conflict Analyzer | Fatima Alharake</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    /* Back Navigation Link */
+    .back-nav {
+      margin-bottom: 24px;
+    }
+    .back-nav a {
+      color: #0969da;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .back-nav a:hover {
+      color: #0550ae;
+      transform: translateX(-3px);
+    }
+
+    /* Article Header */
+    header {
+      margin-bottom: 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #0969da;
+      background: #ddf4ff;
+      border: 1px solid rgba(9, 105, 218, 0.25);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      margin-bottom: 0.85rem;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      line-height: 1.25;
+      font-weight: 800;
+      margin-bottom: 0.85rem;
+      color: #1f2328;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: #57606a;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    /* Content Headings */
+    h2 {
+      font-size: 1.5rem;
+      color: #1f2328;
+      margin: 2.5rem 0 1rem;
+      border-bottom: 1px solid #d0d7de;
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      color: #0969da;
+      margin: 1.6rem 0 0.6rem;
+    }
+
+    h4 {
+      font-size: 1.05rem;
+      color: #1f2328;
+      margin: 1.2rem 0 0.4rem;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      color: #24292f;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    .figure-container {
+      margin: 1.75rem 0;
+      text-align: center;
+    }
+
+    .figure-container img {
+      max-width: 100%;
+      border-radius: 8px;
+      border: 1px solid #d0d7de;
+      display: block;
+      margin: 0 auto;
+    }
+
+    figcaption {
+      font-size: 0.88rem;
+      color: #57606a;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    strong {
+      color: #1f2328;
+    }
+
+    /* Cards & Callouts */
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #d0d7de;
+      border-radius: 10px;
+      padding: 1.35rem;
+      margin: 1.35rem 0;
+      box-shadow: 0 1px 3px rgba(31, 35, 40, 0.04);
+    }
+
+    .callout {
+      border-left: 4px solid #0969da;
+      background: #f6f8fa;
+      border-radius: 0 8px 8px 0;
+      padding: 1.1rem 1.35rem;
+      margin: 1.35rem 0;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: #0969da;
+      margin-bottom: 0.35rem;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    code {
+      background: rgba(175, 184, 193, 0.2);
+      padding: 0.2em 0.4em;
+      border-radius: 4px;
+      font-size: 88%;
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    ul, ol {
+      margin-left: 1.5rem;
+      margin-bottom: 1.35rem;
+      color: #24292f;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+      line-height: 1.6;
+    }
+
+    /* =========================================
+       DARK MODE OVERRIDES (Matches style.css)
+       ========================================= */
+    @media (prefers-color-scheme: dark) {
+      .back-nav a {
+        color: #58a6ff;
+      }
+      .back-nav a:hover {
+        color: #79c0ff;
+      }
+      .badge {
+        background: #1f2937;
+        color: #58a6ff;
+        border-color: #388bfd;
+      }
+      h1, h2, h4, strong {
+        color: #e6edf3;
+      }
+      h2 {
+        border-bottom-color: #30363d;
+      }
+      h3 {
+        color: #58a6ff;
+      }
+      .subtitle, p, li {
+        color: #cbd5e1;
+      }
+      .card {
+        background-color: #161b22;
+        border-color: #30363d;
+      }
+      .callout {
+        background: #161b22;
+        border-left-color: #58a6ff;
+      }
+      .callout-title {
+        color: #58a6ff;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BACK LINK -->
+  <div class="back-nav">
+    <a href="../index.html">← Back to Portfolio</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <header>
+    <span class="badge">Knowledge Graphs &bull; Agentic AI</span>
+    <h1>Hardware_Checker: Turning Scattered Engineering Specs into a Live Conflict-Detection Graph</h1>
+    <p class="subtitle">
+      A Neo4j Knowledge Graph and interactive Streamlit + LangGraph workbench for tracking hardware requirements, catching cross-subsystem conflicts, and simulating what-if changes.
+    </p>
+    <div class="tech-stack" style="margin-top: 14px;">
+      <b>Tech Stack:</b> Python · Streamlit · Neo4j · LangGraph · LangChain · Google Gemini · PyVis · Pydantic · pdfplumber · python-docx · fpdf2 · pytest
+    </div>
+  </header>
+
+  <!-- OVERVIEW -->
+  <section>
+    <h2>1. Overview</h2>
+    <p>
+      Hardware engineering teams often track requirements across scattered Word specs, emails, Slack notes, and lab reports—making it easy for late change requests (e.g., thermal, power, enclosure, or security updates) to silently break existing constraints.
+    </p>
+    <p>
+      <strong>Hardware_Checker</strong> solves this by turning unstructured engineering documents into a live <strong>Neo4j Knowledge Graph</strong> paired with an interactive <strong>Streamlit + LangGraph</strong> workbench.
+    </p>
+    <figure class="figure-container">
+      <img src="../assets/hardware-checker-demo.jpg" alt="Hardware_Checker Workbench Preview">
+      <figcaption><b>Figure 1:</b> Interactive Streamlit + PyVis Knowledge Graph workbench showing What-If impact preview and conflict detection.</figcaption>
+    </figure>
+  </section>
+
+  <!-- KEY FEATURES -->
+  <section>
+    <h2>2. Key Features</h2>
+
+    <div class="card">
+      <h3>Multi-Format Document Ingestion</h3>
+      <p>
+        Parses <code>.pdf</code> (<code>pdfplumber</code> / <code>pypdf</code>), <code>.docx</code> (<code>python-docx</code>), <code>.txt</code>, and <code>.xml</code> (including ReqIF/PURE specs) to extract requirements, metrics, stakeholders, and subsystems.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Knowledge Graph Conflict Detection</h3>
+      <p>
+        Models requirements in <strong>Neo4j</strong> using structured nodes (<code>Stakeholder</code>, <code>Subsystem</code>, <code>Requirement</code>, <code>Source</code>) and relationships (<code>BELONGS_TO</code>, <code>CONSTRAINS</code>, <code>REQUESTED</code>, <code>EXTRACTED_FROM</code>, <code>CONFLICTS_WITH</code>), complete with an automatic <strong>In-Memory Fallback</strong> when Neo4j is offline.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Interactive Conflict Visualization</h3>
+      <p>
+        Renders the requirement network with <strong>PyVis</strong>, highlighting conflicting requirements and <code>CONFLICTS_WITH</code> edges in red so engineers can immediately spot broken dependencies.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>AI + Deterministic Agent Modes</h3>
+      <p>
+        Uses <strong>LangGraph</strong> tool-calling with <strong>Google Gemini</strong>—alongside a built-in deterministic graph-traversal fallback for offline or keyless use—to answer multi-hop impact questions, add or update requirements, and propose engineering trade-offs.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>What-If Impact Preview &amp; Audit Export</h3>
+      <p>
+        Lets users preview potential conflicts before committing a new requirement to the graph, track an overall readiness score, and export conflict audit reports to <strong>Markdown</strong> and <strong>PDF</strong> (<code>fpdf2</code>).
+      </p>
+    </div>
+  </section>
+
+  <hr style="margin-top: 3rem; margin-bottom: 2rem;">
+
+  <!-- BOTTOM BACK LINK -->
+  <div class="back-nav" style="margin-bottom: 3rem;">
+    <a href="../index.html">← Back to Portfolio</a>
+  </div>
+
+</body>
+</html>
