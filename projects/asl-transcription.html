@@ -141,7 +141,8 @@
       text-align: center;
     }
 
-    .figure-container img {
+    .figure-container img,
+    .figure-container video {
       max-width: 100%;
       border-radius: 8px;
       border: 1px solid #d0d7de;
@@ -273,7 +274,10 @@
 
     <!-- LIVE DEMO EMBED -->
     <figure class="figure-container">
-      <img src="../assets/asl-demo.gif" alt="Live ASL Sign Transcription Demo" width="650">
+      <video width="650" autoplay muted loop playsinline controls>
+        <source src="../assets/asl-demo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
       <figcaption><b>Figure 1:</b> Real-time ASL recognition in action, tracking skeletal keypoints and generating live subtitles.</figcaption>
     </figure>
 
