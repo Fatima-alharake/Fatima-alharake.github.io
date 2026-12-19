@@ -88,7 +88,10 @@
 
           <details open>
             <summary>🎬 Watch Demo & Architecture</summary>
-            <img src="assets/asl-demo.gif" alt="ASL Sign Transcription Demo" class="demo">
+            <video class="demo" autoplay muted loop playsinline controls>
+              <source src="assets/asl-demo.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
             <p style="margin-top: 12px;">
               Extracts 3D keypoints via <b>MediaPipe Holistic</b> and classifies landmark sequences with a <b>Temporal Convolutional Network (TCN)</b> trained using <b>Supervised Contrastive Learning (SupCon)</b>.
             </p>
@@ -108,6 +111,10 @@
           <p>
             Uses lightweight generative AI models to reconstruct high-resolution fluid flow fields from coarse simulations. Compares a deterministic U-Net baseline against a probabilistic Conditional VAE (cVAE) to capture turbulent vortices and estimate predictive confidence.
           </p>
+          <details open>
+            <summary>🖼️ View Simulation Preview</summary>
+            <img src="assets/flowgen-demo.jpg" alt="FlowSR Simulation Preview" class="demo">
+          </details>
           <div class="tech-stack">
             <b>Skills & Tech:</b> PyTorch, NumPy, SciPy, Matplotlib, HDF5, cVAE, U-Net, Deep Learning.
           </div>
