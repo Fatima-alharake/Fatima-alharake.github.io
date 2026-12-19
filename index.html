@@ -6,124 +6,181 @@
   <title>Fatima Alharake | AI Engineer & Researcher</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="has-sidebar">
 
-  <div class="header-container">
-    <div class="header-text">
-      <h1>Hi, I'm Fatima Alharake</h1>
-      <h3>AI Engineer & Researcher</h3>
-      <p>
-        I hold a Bachelor’s in Computer Science and a Master’s in AI. My work bridges strong theoretical foundations with applied engineering, spanning computer vision, generative modeling, and agentic LLM systems.
-      </p>
-      <div class="links">
-        <a href="mailto:fatima_alharake@outlook.com" title="Email" aria-label="Email">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-    </svg></a>
-        <a href="https://www.linkedin.com/in/fatima-al-harake-954a812ba/" target="_blank" title="LinkedIn" aria-label="LinkedIn">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.2a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z"/>
-    </svg>
-  </a>
-        <a href="https://github.com/Fatima-alharake" target="_blank" title="GitHub" aria-label="GitHub">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-    </svg>
-  </a>
-      </div>
-    </div>
-    <img src="assets/selfie_cropped.jpeg" alt="Fatima Alharake" class="profile-pic">
+  <div class="page-layout">
+    <!-- STICKY SIDEBAR NAVIGATION -->
+    <aside class="sidebar" aria-label="Page navigation">
+      <div class="sidebar-title">Contents</div>
+      <nav class="sidebar-nav">
+        <a href="#about" class="sidebar-link active">About</a>
+
+        <a href="#projects" class="sidebar-link">Projects</a>
+        <div class="sidebar-sub">
+          <a href="#project-asl" class="sidebar-link">
+            <span>ASL Transcription</span>
+            <span class="nav-tag">Computer Vision</span>
+          </a>
+          <a href="#project-flowsr" class="sidebar-link">
+            <span>FlowSR</span>
+            <span class="nav-tag">Generative AI</span>
+          </a>
+          <a href="#project-hardware" class="sidebar-link">
+            <span>Hardware_Checker</span>
+            <span class="nav-tag">Agentic AI</span>
+          </a>
+        </div>
+
+        <a href="#experience" class="sidebar-link">Experience</a>
+        <div class="sidebar-sub">
+          <a href="#exp-enchanted" class="sidebar-link">
+            <span>Enchanted Tools</span>
+            <span class="nav-tag">Embedded AI - LLM</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <section id="about" class="header-container">
+        <div class="header-text">
+          <h1>Hi, I'm Fatima Alharake</h1>
+          <h3>AI Engineer & Researcher</h3>
+          <p>
+            I hold a Bachelor’s in Computer Science and a Master’s in AI. My work bridges strong theoretical foundations with applied engineering, spanning computer vision, generative modeling, and agentic LLM systems.
+          </p>
+          <div class="links">
+            <a href="mailto:fatima_alharake@outlook.com" title="Email" aria-label="Email">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/fatima-al-harake-954a812ba/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.2a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z"/>
+              </svg>
+            </a>
+            <a href="https://github.com/Fatima-alharake" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <img src="assets/selfie_cropped.jpeg" alt="Fatima Alharake" class="profile-pic">
+      </section>
+
+      <hr>
+
+      <section id="projects">
+        <h2>Featured Projects</h2>
+
+        <div class="project" id="project-asl">
+          <h3>
+            ASL Sign Transcription
+            <a href="https://fatima-alharake.github.io/sign_transcription/" target="_blank" rel="noopener noreferrer" class="deep-dive-btn">Live App ↗</a>
+            <a href="projects/asl-transcription.html" class="deep-dive-btn">Detailed Explanation ↗</a>
+          </h3>
+          <p>
+            Real-time camera interface that transcribes sign language into live closed captions.
+          </p>
+
+          <details open>
+            <summary>🎬 Watch Demo & Architecture</summary>
+            <img src="assets/asl-demo.gif" alt="ASL Sign Transcription Demo" class="demo">
+            <p style="margin-top: 12px;">
+              Extracts 3D keypoints via <b>MediaPipe Holistic</b> and classifies landmark sequences with a <b>Temporal Convolutional Network (TCN)</b> trained using <b>Supervised Contrastive Learning (SupCon)</b>.
+            </p>
+          </details>
+
+          <div class="tech-stack">
+            <b>Skills & Tech:</b> Computer Vision, Deep Learning, PyTorch, MediaPipe, OpenCV, TCN, SupCon.
+          </div>
+        </div>
+
+        <div class="project" id="project-flowsr">
+          <h3>
+            FlowSR : Generative Super-Resolution for 2D Fluid Dynamics
+            <a href="https://fatima-alharake.github.io/flowGen_simulation/" target="_blank" rel="noopener noreferrer" class="deep-dive-btn">Live App ↗</a>
+            <a href="projects/flowgen.html" class="deep-dive-btn">Detailed Explanation ↗</a>
+          </h3>
+          <p>
+            Uses lightweight generative AI models to reconstruct high-resolution fluid flow fields from coarse simulations. Compares a deterministic U-Net baseline against a probabilistic Conditional VAE (cVAE) to capture turbulent vortices and estimate predictive confidence.
+          </p>
+          <div class="tech-stack">
+            <b>Skills & Tech:</b> PyTorch, NumPy, SciPy, Matplotlib, HDF5, cVAE, U-Net, Deep Learning.
+          </div>
+        </div>
+
+        <div class="project" id="project-hardware">
+          <h3>
+            Hardware_Checker : Knowledge Graph Requirement &amp; Conflict Analyzer
+            <a href="https://hardware-checker.streamlit.app/" target="_blank" rel="noopener noreferrer" class="deep-dive-btn">Live App ↗</a>
+            <a href="projects/hardware-checker.html" class="deep-dive-btn">Detailed Explanation ↗</a>
+          </h3>
+          <p>
+            Turns scattered hardware engineering documents (Word specs, PDFs, XML/ReqIF, and lab notes) into a live Neo4j Knowledge Graph paired with an interactive Streamlit + LangGraph workbench to detect constraint conflicts, preview what-if changes, and export audit reports.
+          </p>
+          <details open>
+            <summary>🖼️ View Workbench Preview</summary>
+            <img src="assets/hardware-checker-demo.jpg" alt="Hardware_Checker Workbench Preview" class="demo">
+          </details>
+          <div class="tech-stack">
+            <b>Skills & Tech:</b> Python, Streamlit, Neo4j, LangGraph, LangChain, Google Gemini, PyVis, Pydantic, pdfplumber, python-docx, fpdf2, pytest.
+          </div>
+        </div>
+      </section>
+
+      <hr>
+
+      <section id="experience">
+        <h2>Experience</h2>
+
+        <div class="experience-card" id="exp-enchanted">
+          <div class="experience-content">
+            <h3>
+              Applied AI Research Intern - Embedded AI (SLM)
+            </h3>
+            <p class="company-sub">
+              <b>Enchanted Tools</b> • Paris, France <span class="date">2026 (6 months)</span>
+            </p>
+            <p class="company-desc">
+              <i>Parisian robotics startup developing social humanoid robots (Mirokai) to support healthcare professionals and elderly care.</i>
+            </p>
+
+            <p style="margin-top: 10px;">
+              Mission: Designed and evaluated an edge-deployable Small Language Model to enable natural language interaction and tool calling directly on the robot, without relying on cloud-based inference.
+            </p>
+          </div>
+
+          <div class="experience-media">
+            <img src="assets/enchanted-tools-robot.png" alt="Mirokai Humanoid Robot - Enchanted Tools" class="experience-img">
+          </div>
+        </div>
+      </section>
+    </main>
   </div>
 
-  <hr>
+  <!-- SCROLLSPY FOR STICKY SIDEBAR -->
+  <script>
+    const navLinks = document.querySelectorAll('.sidebar-link');
+    const targets = Array.from(navLinks)
+      .map(link => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
 
-  <div class="nav-bar">
-    <a href="#projects">🚀 Projects</a>
-    <a href="#experience">💼 Experience</a>
-  </div>
-  <section id="projects">
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
 
-  <h2>Featured Projects</h2>
-
-  <div class="project">
-    <h3>
-      ASL Sign Transcription <small style="color: #6e7781; font-size: 0.8em;">(In Progress)</small>
-      <a href="https://fatima-alharake.github.io/sign_transcription/" target="_blank" rel="noopener noreferrer" class="deep-dive-btn">Live App ↗</a>
-      <a href="projects/asl-transcription.html" class="deep-dive-btn">Detailed Explanation ↗</a>
-    </h3>
-    <p>
-      Real-time camera interface that transcribes sign language into live closed captions.
-    </p>
-
-    <details open>
-      <summary>🎬 Watch Demo & Architecture</summary>
-      <img src="assets/asl-demo.gif" alt="ASL Sign Transcription Demo" class="demo">
-      <p style="margin-top: 12px;">
-        Extracts 3D keypoints via <b>MediaPipe Holistic</b> and classifies landmark sequences with a <b>Temporal Convolutional Network (TCN)</b> trained using <b>Supervised Contrastive Learning (SupCon)</b>.
-      </p>
-    </details>
-
-    <div class="tech-stack">
-      <b>Skills & Tech:</b> Computer Vision, Deep Learning, PyTorch, MediaPipe, OpenCV, TCN, SupCon.
-    </div>
-  </div>
-
-  <div class="project">
-    <h3>
-      FlowSR : Generative Super-Resolution for 2D Fluid Dynamics <small style="color: #6e7781; font-size: 0.8em;">(In Progress)</small>
-      <a href="https://fatima-alharake.github.io/flowGen_simulation/" target="_blank" rel="noopener noreferrer" class="deep-dive-btn">Live App ↗</a>
-      <a href="projects/flowgen.html" class="deep-dive-btn">Detailed Explanation ↗</a>
-    </h3>
-    <p>
-      Uses lightweight generative AI models to reconstruct high-resolution fluid flow fields from coarse simulations. Compares a deterministic U-Net baseline against a probabilistic Conditional VAE (cVAE) to capture turbulent vortices and estimate predictive confidence.
-    </p>
-    <div class="tech-stack">
-      <b>Skills & Tech:</b> PyTorch, NumPy, SciPy, Matplotlib, HDF5, cVAE, U-Net, Deep Learning.
-    </div>
-  </div>
-
-  <div class="project">
-    <h3>
-      Hardware_Checker : Knowledge Graph Requirement &amp; Conflict Analyzer
-      <a href="https://hardware-checker.streamlit.app/" target="_blank" rel="noopener noreferrer" class="deep-dive-btn">Live App ↗</a>
-      <a href="projects/hardware-checker.html" class="deep-dive-btn">Detailed Explanation ↗</a>
-    </h3>
-    <p>
-      Turns scattered hardware engineering documents (Word specs, PDFs, XML/ReqIF, and lab notes) into a live Neo4j Knowledge Graph paired with an interactive Streamlit + LangGraph workbench to detect constraint conflicts, preview what-if changes, and export audit reports.
-    </p>
-    <details open>
-      <summary>🖼️ View Workbench Preview</summary>
-      <img src="assets/hardware-checker-demo.jpg" alt="Hardware_Checker Workbench Preview" class="demo">
-    </details>
-    <div class="tech-stack">
-      <b>Skills & Tech:</b> Python, Streamlit, Neo4j, LangGraph, LangChain, Google Gemini, PyVis, Pydantic, pdfplumber, python-docx, fpdf2, pytest.
-    </div>
-  </div>
-  </section>
-
-    <section id="experience">
-  <h2>Experience</h2>
-
-  <div class="experience-card">
-    <div class="experience-content">
-      <h3>Applied AI Research Intern - Embedded AI (SLM)</h3>
-      <p class="company-sub">
-        <b>Enchanted Tools</b> • Paris, France <span class="date">2026 (6 months)</span>
-      </p>
-      <p class="company-desc">
-        <i>Parisian robotics startup developing social humanoid robots (Mirokai) to support healthcare professionals and elderly care.</i>
-      </p>
-
-      <p  style="margin-top: 10px;">
-        Mission: Designed and evaluated an edge-deployable Small Language Model to enable natural language interaction and tool calling directly on the robot, without relying on cloud-based inference. </p>
-
-
-    </div>
-
-    <div class="experience-media">
-      <img src="assets/enchanted-tools-robot.png" alt="Mirokai Humanoid Robot - Enchanted Tools" class="experience-img">
-    </div>
-  </div>
-</section>
+    targets.forEach(target => observer.observe(target));
+  </script>
 </body>
 </html>
