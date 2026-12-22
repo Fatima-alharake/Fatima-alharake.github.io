@@ -238,40 +238,30 @@
   <section>
     <h2>2. Key Features</h2>
 
-    <div class="card">
-      <h3>Multi-Format Document Ingestion</h3>
-      <p>
-        Parses <code>.pdf</code> (<code>pdfplumber</code> / <code>pypdf</code>), <code>.docx</code> (<code>python-docx</code>), <code>.txt</code>, and <code>.xml</code> (including ReqIF/PURE specs) to extract requirements, metrics, stakeholders, and subsystems.
-      </p>
-    </div>
+    <h3>Multi-Format Document Ingestion</h3>
+    <p>
+      Parses <code>.pdf</code> (<code>pdfplumber</code> / <code>pypdf</code>), <code>.docx</code> (<code>python-docx</code>), <code>.txt</code>, and <code>.xml</code> (including ReqIF/PURE specs) to extract requirements, metrics, stakeholders, and subsystems.
+    </p>
 
-    <div class="card">
-      <h3>Knowledge Graph Conflict Detection</h3>
-      <p>
-        Models requirements in <strong>Neo4j</strong> using structured nodes (<code>Stakeholder</code>, <code>Subsystem</code>, <code>Requirement</code>, <code>Source</code>) and relationships (<code>BELONGS_TO</code>, <code>CONSTRAINS</code>, <code>REQUESTED</code>, <code>EXTRACTED_FROM</code>, <code>CONFLICTS_WITH</code>), complete with an automatic <strong>In-Memory Fallback</strong> when Neo4j is offline.
-      </p>
-    </div>
+    <h3>Knowledge Graph Conflict Detection</h3>
+    <p>
+      Models requirements in <strong>Neo4j</strong> using structured nodes (<code>Stakeholder</code>, <code>Subsystem</code>, <code>Requirement</code>, <code>Source</code>) and relationships (<code>BELONGS_TO</code>, <code>CONSTRAINS</code>, <code>REQUESTED</code>, <code>EXTRACTED_FROM</code>, <code>CONFLICTS_WITH</code>), complete with an automatic <strong>In-Memory Fallback</strong> when Neo4j is offline.
+    </p>
 
-    <div class="card">
-      <h3>Interactive Conflict Visualization</h3>
-      <p>
-        Renders the requirement network with <strong>PyVis</strong>, highlighting conflicting requirements and <code>CONFLICTS_WITH</code> edges in red so engineers can immediately spot broken dependencies.
-      </p>
-    </div>
+    <h3>Interactive Conflict Visualization</h3>
+    <p>
+      Renders the requirement network with <strong>PyVis</strong>, highlighting conflicting requirements and <code>CONFLICTS_WITH</code> edges in red so engineers can immediately spot broken dependencies.
+    </p>
 
-    <div class="card">
-      <h3>AI + Deterministic Agent Modes</h3>
-      <p>
-        Uses <strong>LangGraph</strong> tool-calling with <strong>Google Gemini</strong>—alongside a built-in deterministic graph-traversal fallback for offline or keyless use—to answer multi-hop impact questions, add or update requirements, and propose engineering trade-offs.
-      </p>
-    </div>
+    <h3>AI + Deterministic Agent Modes</h3>
+    <p>
+      Uses <strong>LangGraph</strong> tool-calling with <strong>Google Gemini</strong>—alongside a built-in deterministic graph-traversal fallback for offline or keyless use—to answer multi-hop impact questions, add or update requirements, and propose engineering trade-offs.
+    </p>
 
-    <div class="card">
-      <h3>What-If Impact Preview &amp; Audit Export</h3>
-      <p>
-        Lets users preview potential conflicts before committing a new requirement to the graph, track an overall readiness score, and export conflict audit reports to <strong>Markdown</strong> and <strong>PDF</strong> (<code>fpdf2</code>).
-      </p>
-    </div>
+    <h3>What-If Impact Preview &amp; Audit Export</h3>
+    <p>
+      Lets users preview potential conflicts before committing a new requirement to the graph, track an overall readiness score, and export conflict audit reports to <strong>Markdown</strong> and <strong>PDF</strong> (<code>fpdf2</code>).
+    </p>
   </section>
 
   <hr style="margin-top: 3rem; margin-bottom: 2rem;">
