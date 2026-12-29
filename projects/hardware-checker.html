@@ -194,6 +194,9 @@
       .callout-title {
         color: #58a6ff;
       }
+      .figure-container img {
+        border-color: #30363d;
+      }
     }
   </style>
 </head>
@@ -229,8 +232,8 @@
       <strong>Hardware_Checker</strong> solves this by turning unstructured engineering documents into a live <strong>Neo4j Knowledge Graph</strong> paired with an interactive <strong>Streamlit + LangGraph</strong> workbench.
     </p>
     <figure class="figure-container">
-      <img src="../assets/hardware-checker-demo.jpg" alt="Hardware_Checker Workbench Preview">
-      <figcaption><b>Figure 1:</b> Interactive Streamlit + PyVis Knowledge Graph workbench showing What-If impact preview and conflict detection.</figcaption>
+      <img src="../assets/Hardware_Checker_1.png" alt="Hardware_Checker Knowledge Graph Overview and Document Ingestion">
+      <figcaption><b>Figure 1:</b> Interactive Knowledge Graph overview with document ingestion, live node inspection (<code>REQ-03</code>), and linked stakeholders, sources, and conflicts.</figcaption>
     </figure>
   </section>
 
@@ -252,6 +255,19 @@
     <p>
       Renders the requirement network with <strong>PyVis</strong>, highlighting conflicting requirements and <code>CONFLICTS_WITH</code> edges in red so engineers can immediately spot broken dependencies.
     </p>
+    <figure class="figure-container">
+      <img src="../assets/Hardware_Checker_2.png" alt="Hardware_Checker Conflict Detection Graph and Conflicts Tab">
+      <figcaption><b>Figure 2:</b> Zoomed-in conflict graph highlighting <code>CONFLICTS_WITH</code> edges alongside the Conflicts panel explaining contradicting thermal and power constraints (e.g., <code>REQ-02</code> vs. <code>REQ-03</code>).</figcaption>
+    </figure>
+
+    <h3>Structured Requirements Catalog</h3>
+    <p>
+      Tracks every extracted requirement with its quantitative metrics, source provenance, and real-time conflict status so teams can audit or prune constraints directly from the workbench.
+    </p>
+    <figure class="figure-container">
+      <img src="../assets/Hardware_Checker_3.png" alt="Hardware_Checker Requirements Catalog and Graph View">
+      <figcaption><b>Figure 3:</b> Requirements panel listing active constraints, quantitative metrics, and conflict badges synchronized with the live graph.</figcaption>
+    </figure>
 
     <h3>AI + Deterministic Agent Modes</h3>
     <p>
@@ -271,6 +287,7 @@
     <a href="../index.html">← Back to Portfolio</a>
   </div>
 
+  <script src="../lightbox.js"></script>
   <script data-goatcounter="https://fatimaalharake.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>
